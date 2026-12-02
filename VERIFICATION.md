@@ -1,5 +1,11 @@
 # Verification
 
+## Change class on a round — December 2, 2026
+
+A round played on December 1 under the wrong class (0:36.355, Original, room 6BS6JP) was moved from Period 1 - Geo Honors to Period 2 - Geo Honors in the production database at the user's request. No other row changed.
+
+Rounds can now be moved to another class of the same room from Round history. TypeScript checks, eleven rule tests, and the production build passed; lint shows no new findings compared with the previous commit. A local dev server on port 5190 with a throwaway SQLite database (never the production database) passed these checks: the server refuses a change while a round is in progress, with a wrong token, and to a class outside the room; a finished round moved to another class updates the history, shows "Changed from", and makes the pizza leader the new class; moving it back clears the note; a round started and ended from the page stores its token and offers Change class; the active round shows no Change class button; a browser without the stored token shows no buttons. At 375px the class picker fits without horizontal overflow. The local server was stopped and port 5190 verified free.
+
 ## Larger found-set receipts — October 15, 2026
 
 The found-set sidebar is 380px on desktop and 320px at intermediate widths. Receipt cards are 52px tall with 34px symbols and 13px combination numbers; rows remain readable with six sets visible beside the board. Below 650px receipts use one column. The production build and muted local browser flow passed desktop, tablet, 600px, and 390px checks, including exact rendered sizes, no page overflow, score saving, Today/All time, and empty/reset states. The local server was stopped and port 5190 verified free. The staged stylesheet checks and the full public browser flow passed on https://set-room.vercel.app, including the exact larger rendered dimensions. All 29 preexisting rounds and both saved-room bookmarks were preserved; the synthetic production room and score were removed. Runtime source: `86bc6515ad34b5d5a7e5eb60b133944834389686`; deployment: `dpl_97xyf129NLQ6oGbG2yZmHqxTwHB7`.

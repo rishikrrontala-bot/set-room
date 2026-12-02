@@ -49,3 +49,5 @@
 @media(max-width:1100px){.game-layout{grid-template-columns:minmax(0,1fr) 320px}.found-sets{padding-left:22px}.found-sets li{gap:6px}.found-sets .mini-card{min-width:36px}}
 @media(max-width:800px){.game-layout{grid-template-columns:minmax(0,1fr)}.found-sets{position:static;border-left:0;border-top:1px solid var(--rule);padding:24px 0 0}.found-sets ol{grid-template-columns:repeat(2,minmax(0,1fr))}.standings-results{grid-template-columns:minmax(0,1fr);gap:24px}.standings.leaderboard-section{margin-top:32px}}
 @media(max-width:650px){.found-sets ol{grid-template-columns:minmax(0,1fr)}}
+
+.class-change{display:grid;gap:8px;max-width:280px}.class-change .choice[data-slot=select-trigger]{width:100%;min-width:0}.class-change-actions{display:flex;align-items:center;gap:12px}.class-change-actions .primary-button{min-height:42px;padding:9px 13px}.history-table .moved-note{font-size:12px;color:var(--quiet)}.history-table .class-change-button{font-size:12px;color:var(--quiet);margin-top:4px;padding:4px 0}.history-table .class-change-button:hover{color:var(--ink)}
